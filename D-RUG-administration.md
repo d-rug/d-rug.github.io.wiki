@@ -11,12 +11,20 @@ Here is a general outline of tasks associated with D-RUG administration.  Please
     -   Ping speakers the week before to remind them and get a blurb / few lines of demonstration code for announcement e-mails.
     -   Set up a Google+ Hangout On Air before you send an announcement e-mail so that you can include the link.
     -   When applicable, send the announcement for a talk to listservs besides D-RUG (departmental listservs, DSI, etc.)
+   - When there is no talk, send a reminder about a work session a day or two before.
    -    Tweet about the talk, with a link to the G+ Hangout, the day before and day of the talk.  We usually get 1-5 online watchers, often people from Bodega Bay.
 
+## Soliciting speakers
+-   Hit up the regulars
+-   Use the quarterly survey to solicit speakers
+-   Use the quarterly survey to ask for requested topics, then ping the listserv for people who want to give those talks.
+-   I have a couple of times seen someone work through a complicated problem over a series of listserv posts and meetings, and invited them to present it as a case study.  It's a way to bring new people into the group and give beginners confidence. This has worked twice.
 
-- Some languishing topics:
+
+## Some languishing topics:
     -   A tutorial to [**cowplot**](https://github.com/wilkelab/cowplot) for figure layout, which is a natural follow up to Rosie's "Format your plot for publication", one of the most popular posts.
-# Website
+    -   Vince Buffalo and something from his book
+    -   Stan/RStan
 
 # Finances
 
@@ -32,3 +40,17 @@ Here is a general outline of tasks associated with D-RUG administration.  Please
 -   If the person is not at Davis, I e-mail them to let them know this is a Davis list, ask where they heard about us, and let them know that they can still join, but the list is moderated for non-Davis folk.  If they write back, I approve them and then set their posting privileges to moderated. These people rarely write the listserv.
 -   If a post languishes without responses for a while, especially from a new person, I try to make sure it is answered.
 -  In the past I've given a T-shirt to the person who responds to the most questions, but neglected this in the past year.
+
+#  Website
+
+## New tasks 
+-  Keep a list of R/computing/Software Carpentry courses being offered around campus.
+-  Post lessons to the [Mozilla Science lesson repo](https://github.com/mozillascience/studyGroupLessons)? 
+
+# More general RUG management stuff
+-   Software carpentry [blog postsoftware-carpentry.org/blog/2014/11/users-groups-for-ongoing-learning.html]
+-   [Discussion on the Mozilla Science forum](https://forum.mozillascience.org/t/research-coding-q-a-march-24-2015-3-pm-pdt/214)
+
+# Allies
+
+You may want to contact some of these people if you're interested in some sort of cross-RUG coordination:
