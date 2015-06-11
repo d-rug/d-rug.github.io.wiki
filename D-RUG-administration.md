@@ -4,6 +4,7 @@ Here is a general outline of tasks associated with D-RUG administration.  Please
 
 -  At the end of each quarter, make a google survey to select meeting times for the quarter.  Ultimately make the call based on the organizers' schedules.  I usually ping the list of potential speakers before I settle on a time, too, to make sure there aren't conflicts.
     -  Some quarters I include questions about topics that people are interested in.
+-  Schedule a meeting room.  Be sure to do this early before the good rooms are snatched up! The Environmental Science Department has been hosting us in Wickson 2124.  You can view the calendar reservation schedule at http://www.des.ucdavis.edu/ (rightmost drop-down menu), and e-mail our wonderful admin, Jennifer Carriere (jacarriere@ucdavis.edu) to book it.  When the DSI meeting space is open, it would make sense to meet there, and Duncan Temple-Lang can organize this.
 -  Cookie supply for weekly meetings.  A box of TJ's dunkers is ~$5.  When the spring rolls around, order as many boxes of Girl Scout Cookies as you can for an ongoing supply.
 -   Speakers:
     -   Aim for ~5 speakers per quarter, about every other week.
