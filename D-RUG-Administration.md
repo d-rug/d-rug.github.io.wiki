@@ -2,18 +2,22 @@ Here is a general outline of tasks associated with D-RUG administration.  Please
 
 # Meeting organization
 
--  At the end of each quarter, make a google survey to select meeting times for the quarter.  Ultimately make the call based on the organizers' schedules.  I usually ping the list of potential speakers before I settle on a time, too, to make sure there aren't conflicts.
-    -  Some quarters I include questions about topics that people are interested in.
--  Schedule a meeting room.  Be sure to do this early before the good rooms are snatched up! The Environmental Science Department has been hosting us in Wickson 2124.  E-mail our wonderful admin, Jennifer Carriere (jacarriere@ucdavis.edu) to book it.  When the DSI meeting space is open, it would make sense to meet there, and Duncan Temple-Lang can organize this.
--  Cookie supply for weekly meetings.  A box of TJ's dunkers is ~$5.  When the spring rolls around, order as many boxes of Girl Scout Cookies as you can for an ongoing supply.
--   Speakers:
+## Times and Locations
+
+-  At the end of each quarter, make a google survey to select meeting times for the quarter. We have one set up here: https://forms.gle/WSbgbL7H2JYmfTBq8 ([spreadsheet here](https://docs.google.com/spreadsheets/d/11F9WMp-rRdn6f9WyCifz2Vmm3dwIYg29j-lYb3di3Uc/edit?usp=sharing)).  Ultimately make the call based on the coordinators' schedules.  I usually ping the list of potential speakers before I settle on a time, too, to make sure there aren't conflicts.
+-  Schedule a meeting room.  Be sure to do this early before the good rooms are snatched up! Potential Options:
+    * The Data Lab (formerly DSI) meeting space we've used in room 360 is coordinated through Pamela Reynolds (plreynolds@ucdavis.edu). Check in with her about what times the room may be available before sending the survey out.  
+    * The Environmental Science Department has hosted us in Wickson 2124.  E-mail our wonderful admin, Jennifer Carriere (jacarriere@ucdavis.edu) to book it. 
+-  Cookie supply for weekly meetings.  A box of TJ's dunkers is ~$5.  When the spring rolls around, order as many boxes of Girl Scout Cookies as you can for an ongoing supply. (*This requires some funding...*)
+
+## Speakers
     -   Aim for ~5 speakers per quarter, about every other week.
     -   Be sure to schedule the first couple of speakers for the quarter well ahead of time, as people need some time to prepare.
     -   Ping speakers the week before to remind them and get a blurb / few lines of demonstration code for announcement e-mails.
-    -   Set up a Google+ Hangout On Air before you send an announcement e-mail so that you can include the link.
+    -   Set up a Google/YouTube Screencast On Air before you send an announcement e-mail so that you can include the link. (See here for how to set up a screencast) 
     -   When applicable, send the announcement for a talk to listservs besides D-RUG (departmental listservs, DSI, etc.)
    - When there is no talk, send a reminder about a work session a day or two before.
-   -    Tweet about the talk, with a link to the G+ Hangout, the day before and day of the talk.  We usually get 1-5 online watchers, often people from Bodega Bay.
+   -    Tweet about the talk, with a link to screencast, the day before and day of the talk.  We usually get 1-5 online watchers, often people from Bodega Bay.
 
 ## Soliciting speakers
 -   Hit up the regulars
