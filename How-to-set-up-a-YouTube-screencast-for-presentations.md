@@ -1,4 +1,4 @@
-(*updated 2019-09-19, RP*)
+(**updated 2019-09-19, this no longer works**)
 
 These are basic instructions to setup a youtube webcast/screencast, useful for presentations. We've used this for D-RUG meetings and the [R-DAVIS](https://gge-ucd.github.io/R-DAVIS/) course
 
